@@ -2,6 +2,10 @@
 
 This project classifies anime character wallpapers (images and videos) using **CLIP (ViT-B/16)** and organizes them into character folders based on visual similarity to reference images.
 
+
+https://github.com/user-attachments/assets/ddd8359d-ab6f-442c-b6d6-22d733046b76
+
+
 ## Overview
 
 - Uses image embeddings from CLIP for zero-shot style matching.
